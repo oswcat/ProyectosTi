@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyectos TI</title>
+    <link rel="icon" type="image/png" href="assets/images/Logo Proyectos .png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Sans+Narrow:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://code.highcharts.com/maps/highmaps.js"></script>
+    <script src="https://code.highcharts.com/maps/modules/exporting.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['"PT Sans"', 'sans-serif'],
+              'narrow': ['"PT Sans Narrow"', 'sans-serif'],
+            },
+            colors: {
+              'primary': '#FFFFFF',          // White background
+              'primary-darker': '#F9FAFB',  // Off-white/Light gray for sections
+              'secondary': '#FF6A00',      // Tech Orange for CTAs
+              'secondary-hover': '#FF7A1A', // Lighter orange for hover
+              'accent': '#1F6AE1',         // Optional Tech Blue
+              'text-primary': '#1A1A1A',   // Dark Gray for main text
+              'text-secondary': '#7A7A7A',   // Medium Gray for secondary text
+              'text-tertiary': '#B3B3B3',   // Light Gray for subtitles/borders
+              'border-color': '#E5E7EB',   // Border color
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 0.6s ease-out forwards',
+              'scroll': 'scroll 40s linear infinite',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              scroll: {
+                '0%': { transform: 'translateX(0)' },
+                '100%': { transform: 'translateX(calc(-250px * 7))' }, // Adjust based on logo width and count
+              },
+            }
+          }
+        }
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.12.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-primary text-text-secondary">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
